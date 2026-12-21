@@ -1,0 +1,39 @@
+//// Project requirements
+Module 1: Customer registration
+
+1. Accept customer name.
+2. Generate or accept a large account number using BigInteger.
+3. Accept initial deposit using BigDecimal.
+4. Store multiple customer accounts.
+5. Maintain account status.
+
+class Customer {
+    String customerName;
+    BigInteger accountNumber;
+    BigDecimal balance;
+    boolean accountActive;
+}
+
+
+Module 2: Banking operations
+1. Deposit money.
+2. Withdraw money.
+3. Transfer money between two accounts.
+4. Check account balance.
+5. Calculate interest.
+6. Display transaction history.
+
+class Transaction {
+    BigInteger transactionId;
+    BigInteger accountNumber;
+    String transactionType;
+    BigDecimal amount;
+}
+
+
+
+Module 3: Financial calculations
+1. Calculate annual interest.
+2. Calculate monthly interest.
+3. Calculate account balance after interest.
+4. Calculate total deposits and withdrawals.
