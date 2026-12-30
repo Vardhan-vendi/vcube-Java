@@ -7,9 +7,14 @@ package com.conditional;
 //
 //3. Given an integer, print "Even" if it is divisible by 2 else print "odd"
 
+//4. Check whether a number is completely divisible by 5.
+
+//5. Voting Eligibility: Check whether a person's age is greater than or equal to 18.
+//6.  Divisible by Both: Check whether a number is divisible by both 3 and 7.
+
 import java.util.Scanner;
 
-public class IfElseStatements {
+public class Demo1 {
 	
 		
 		public static void main(String[] args) {
@@ -45,10 +50,24 @@ public class IfElseStatements {
 		public static boolean isEven(int num) {
 			return num %2 == 0;
 		}
+		public static boolean isDivisibleBy5(int num) {
+			return num%5==0;
+		}
+		public static boolean isEligible (int age) {
+			return age>=18;
+		}
+		public static boolean isDivisibleBy3And7(int num) {
+			return (num%3==0 && num%7==0);
+		}
+		
 		public static boolean isValid(String str,String input) {
 			return str.equals(input);
 		}
 		
 		
+		
+		
 }
+
+
 
